@@ -383,7 +383,7 @@ footer .icon { width: .94rem; height: .94rem; }
   .tools, .sections { gap: 1.25rem; }
   .intro { min-height: auto; }
   .lead { width: 100%; padding-block: 2rem; }
-  .book { width: 71%; left: 78%; transform: translate(-50%, -60%); }
+  .book { width: min(57%, 21rem); top: 6.5rem; left: 78%; }
   .summary { width: 56%; font-size: 1rem; }
   .search { max-width: 100%; width: 100%; margin-top: 1.4rem; }
   h1 { font-size: clamp(2.3rem, 6vw, 3rem); }
@@ -406,8 +406,8 @@ footer .icon { width: .94rem; height: .94rem; }
   .eyebrow::before { width: 1.5rem; }
   h1 { font-size: clamp(2.13rem, 10.35vw, 3.25rem); margin: .8rem 0 1.1rem; line-height: 1.05; }
   h1 span { display: block; width: fit-content; }
-  .book { top: 6.9rem; left: 78%; width: min(78%, 23rem); transform: translate(-50%, -51%); }
-  .summary { width: 100%; max-width: 100%; line-height: 1.55; }
+  .book { top: clamp(5.5rem, 22vw, 6.4rem); width: min(73%, 19.8rem); }
+  .summary { width: 100%; max-width: 100%; line-height: 1.55; text-wrap: pretty; }
   .search { min-height: 3.2rem; padding-left: .85rem; margin-top: 1.2rem; }
   .search > .icon { width: 1.25rem; height: 1.25rem; }
   #query { padding-block: .75rem; }
@@ -428,11 +428,12 @@ footer .icon { width: .94rem; height: .94rem; }
   .list .card[data-id="prototype"] .action { grid-column: 1; }
   footer nav { gap: .6rem 1.2rem; }
 }
-@media (max-width: 26rem) {
+@media (max-width: 29rem) {
   #count { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
+@media (max-width: 26rem) {
   .sections .icon, #total { display: none; }
   .tools, .sections { gap: .8rem; }
-  .book { top: 6.1rem; }
 }
 @media (max-width: 22rem) {
   .tools, .sections { gap: .6rem; }
